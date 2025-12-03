@@ -24,25 +24,11 @@
 
 #### **Tools & Frameworks**
 - Linux • Git • LaTeX  
-- React (beginner) • Node.js  
+- React • Node.js  
 - NumPy • Pandas • Unity • Godot
 
 ---
 
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=react" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=react" />
-</p>
-
----
-
-### 📫 Reach Me
- 
-
----
 
 ### ✨ Fun Fact
 I’m happiest when I’m breaking things just to understand how to rebuild them.
